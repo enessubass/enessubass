@@ -1,5 +1,7 @@
 # Enes Subas
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--0360--1517-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-0360-1517)
+
 Offensive Security & Software Engineer working across application security, AI-assisted mobile/security tooling, elliptic-curve & post-quantum cryptography (`secp256k1`, `BN254`, `BLS12-381`, `ML-KEM`, `CSIDH`/`SQISign`), zero-knowledge circuits (`gnark`), and formal verification (`Lean 4`).
 
 ---
